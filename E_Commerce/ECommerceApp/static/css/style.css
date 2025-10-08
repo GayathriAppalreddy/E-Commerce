@@ -1,0 +1,221 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+@media (min-width: 1024px) {
+  .product-card {
+    width: 22%;   
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .product-card {
+    width: 100%;   
+  }
+}
+
+@media (max-width: 767px) {
+  .product-card {
+    width: 100%;   
+  }
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 10px;
+}
+
+nav {
+  background: #222;
+  color: #fff;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+nav .logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+nav ul li a:hover {
+  color: #ff9800;
+}
+
+.carousel {
+  width: 100%;
+  height: 450px;
+  overflow: hidden;
+  position: relative;
+  
+}
+.carousel img {
+  top:20px;
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  display: none;
+}
+
+
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
+
+.container {
+  padding: 20px;
+  text-align: center;
+}
+
+#loginModal {
+  display: none;
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.6);
+  justify-content: center;
+  align-items: center;
+}
+#loginModal .modal-content {
+  background: white;
+  padding: 20px;
+  border-radius: 5px;
+  width: 300px;
+  text-align: center;
+}
+#loginModal input {
+  width: 90%;
+  padding: 8px;
+  margin: 10px 0;
+}
+#loginModal button {
+  padding: 8px 15px;
+  margin: 5px;
+  background: #222;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+#loginModal button:hover {
+  background: #ff9800;
+}
+
+.footer {
+  background: linear-gradient(135deg, #272828, #3c3c3c);
+  color: #ddd;
+  padding: 20px 20px;
+  margin-top: 10px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 40px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.footer-section h3, 
+.footer-section h4 {
+  margin-bottom: 15px;
+  font-size: 18px;
+  color: #f4b400; 
+}
+
+.footer-section p {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #aaa;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin: 10px 0;
+}
+
+.footer-section ul li a {
+  color: #bbb;
+  text-decoration: none;
+  transition: color 0.3s ease, padding-left 0.3s ease;
+  font-size: 14px;
+}
+
+.footer-section ul li a:hover {
+  color: #fff;
+  padding-left: 5px;
+}
+
+
+.newsletter {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+.newsletter input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+}
+.newsletter button {
+  background: #f4b400;
+  border: none;
+  padding: 10px 10px;
+  cursor: pointer;
+  color: #000;
+  font-weight: bold;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+.newsletter button:hover {
+  background: #ffca28;
+  transform: scale(1.05);
+}
+
+.social-icons {
+  margin-top: 5px;
+}
+.social-icons a img {
+  width: 30px;
+  margin: 0 8px;
+  filter: brightness(0) invert(1);
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+.social-icons a img:hover {
+  transform: translateY(-4px);
+  filter: brightness(0.8) invert(1);
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 13px;
+  color: #777;
+}

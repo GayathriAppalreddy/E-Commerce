@@ -1,0 +1,227 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessories - MyShop</title>
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+  <script src="{% static 'js/script.js' %}">
+   function addToCart(productName) {
+  alert(productName + " added to your cart!");
+}
+</script>
+  <style>
+    .accessories-container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.accessories-container h1 {
+  font-size: 2.4rem;
+  margin-bottom: 10px;
+  color: #2e7d32;
+}
+
+.accessories-container p {
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+  color: #555;
+}
+
+.accessories-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.product-card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+  padding-bottom: 15px;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+}
+
+.product-card img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+}
+
+.product-card h3 {
+  margin: 12px 0 6px;
+  font-size: 18px;
+  color: #333;
+}
+
+.product-card p {
+  font-size: 16px;
+  color: #2e7d32;
+  font-weight: bold;
+}
+
+.product-card button {
+  margin-top: 8px;
+  padding: 10px 15px;
+  border: none;
+  background: #2e7d32;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.3s ease;
+}
+
+.product-card button:hover {
+  background: #388e3c;
+}
+
+  </style>
+</head>
+<body>
+
+  <header>
+    
+    <nav>
+      <div class="logo">🛒MyShop</div>
+      <ul>
+        <li><a href="{% url 'home' %}">Home</a></li> 
+        <li> <a href="{% url 'about' %}">About</a> </li>
+        <li> <a href="{% url 'women' %}">Women’s World</a> </li>
+        <li> <a href="{% url 'men' %}">Men’s World</a> </li>
+        <li> <a href="{% url 'accessories' %}">Accessories</a> </li>
+        <li> <a href="{% url 'billing' %}">Billing</a> </li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="accessories-container">
+    <h1>Accessories Collection</h1>
+    <p>Upgrade your style with the latest accessories</p>
+
+    <div class="accessories-grid">
+     
+      <div class="product-card">
+        <img src="{% static 'images/acc1.jpg' %}" alt="Handbag">
+        <h3>Leather Handbag</h3>
+        <p>₹2,499</p>
+        <button onclick="addToCart('Leather Handbag')">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="{% static 'images/acc2.jpg' %}" alt="Sunglasses">
+        <h3>Stylish Sunglasses</h3>
+        <p>₹899</p>
+        <button onclick="addToCart('Stylish Sunglasses')">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="{% static 'images/acc3.jpg' %}" alt="Watch">
+        <h3>Smart Watch</h3>
+        <p>₹3,499</p>
+        <button onclick="addToCart('Smart Watch')">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="{% static 'images/acc4.jpg' %}" alt="Necklace">
+        <h3>Gold Necklace</h3>
+        <p>₹5,999</p>
+        <button onclick="addToCart('Gold Necklace')">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="{% static 'images/acc5.jpg' %}" alt="Shoes">
+        <h3>Sports Shoes</h3>
+        <p>₹1,999</p>
+        <button onclick="addToCart('Sports Shoes')">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="{% static 'images/acc6.jpg' %}" alt="Scarf">
+        <h3>Silk Scarf</h3>
+        <p>₹699</p>
+        <button onclick="addToCart('Silk Scarf')">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="{% static 'images/acc7.jpg' %}" alt="Wallet">
+        <h3>Leather Wallet</h3>
+        <p>₹1,299</p>
+        <button onclick="addToCart('Leather Wallet')">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="{% static 'images/acc8.jpg' %}" alt="Cap">
+        <h3>Casual Cap</h3>
+        <p>₹499</p>
+        <button onclick="addToCart('Casual Cap')">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="{% static 'images/acc9.jpg' %}" alt="Bracelet">
+        <h3>Silver Bracelet</h3>
+        <p>₹1,099</p>
+        <button onclick="addToCart('Silver Bracelet')">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="{% static 'images/acc10.jpg' %}" alt="Backpack">
+        <h3>Travel Backpack</h3>
+        <p>₹2,799</p>
+        <button onclick="addToCart('Travel Backpack')">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="{% static 'images/acc11.jpg' %}" alt="Earrings">
+        <h3>Diamond Earrings</h3>
+        <p>₹7,499</p>
+        <button onclick="addToCart('Diamond Earrings')">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="{% static 'images/acc12.jpg' %}" alt="Belt">
+        <h3>Designer Belt</h3>
+        <p>₹1,599</p>
+        <button onclick="addToCart('Designer Belt')">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section">
+        <h3>MyShop</h3>
+        <p>Trendy fashion & stylish accessories at your doorstep.</p>
+      </div>
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="women.html">Women’s World</a></li>
+        <li><a href="men.html">Men’s World</a></li>
+        <li><a href="accessories.html">Accessories</a></li>
+        <li><a href="billing.html">Billing</a></li>         
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Contact</h4>
+        <p>Email: support@myshop.com</p>
+        <p>Phone: +91 98765 43210</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 MyShop | All Rights Reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

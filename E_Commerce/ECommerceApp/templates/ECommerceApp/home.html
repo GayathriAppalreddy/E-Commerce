@@ -1,0 +1,95 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MyShop - Home</title>
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+  <nav>
+    <div class="logo">🛒 MyShop</div>
+    <ul>
+      <li><a href="{% url 'home' %}">Home</a></li> 
+        <li> <a href="{% url 'about' %}">About</a> </li>
+        <li> <a href="{% url 'women' %}">Women’s World</a> </li>
+        <li> <a href="{% url 'men' %}">Men’s World</a> </li>
+        <li> <a href="{% url 'accessories' %}">Accessories</a> </li>
+        <li> <a href="{% url 'billing' %}">Billing</a> </li>
+      <li><a href="#" id="loginBtn" onclick="openLogin()">Login</a></li>
+      <li><a href="#" id="logoutBtn" onclick="logoutUser()" style="display:none;">Logout</a></li>
+    </ul>
+  </nav>
+
+  <div class="carousel">
+    <img src="{% static 'images/image5.jpg' %}" alt="Slide 1">
+    <img src="{% static 'images/image7.jpg' %}" alt="Slide 2" width="400px" height="400px">
+    <img src="{% static 'images/image6.jpg' %}" alt="Slide 3">
+    <img src="{% static 'images/image3.jpg' %}" width="100px" height="100px" alt="Slide 4">
+    <img src="{% static 'images/image4.jpg' %}" alt="Slide 5">
+    <img src="{% static 'images/men.jpg' %}" alt="Slide 6">
+  </div>
+
+  <div class="container">
+    <h1>Welcome to MyShop</h1>
+    <p>Your one-stop shop for everything fashion!</p>
+  </div>
+
+  <div id="loginModal">
+    <div class="modal-content">
+      <h2>Login</h2>
+      <form onsubmit="loginUser(event)">
+        <input type="text" placeholder="Username" required><br>
+        <input type="password" placeholder="Password" required><br>
+        <button type="submit">Login</button>
+        <button type="button" onclick="closeLogin()">Close</button>
+      </form>
+    </div>
+  </div>
+
+  <footer class="footer">
+  <div class="footer-container">
+    <div class="footer-section">
+      <h3>MyShop</h3>
+      <p>Your one-stop destination for Men’s, Women’s & Accessories shopping.</p>
+    </div>
+
+    <div class="footer-section">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="women.html">Women’s World</a></li>
+        <li><a href="men.html">Men’s World</a></li>
+        <li><a href="accessories.html">Accessories</a></li>
+        <li><a href="billing.html">Billing</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h4>Customer Service</h4>
+      <ul>
+        <li><a href="#">Help & FAQs</a></li>
+        <li><a href="#">Shipping & Returns</a></li>
+        <li><a href="#">Order Tracking</a></li>
+        <li><a href="#">Payment Options</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+
+      <div class="social-icons">
+        <h4>Follow Us</h4>
+        <img src="{% static 'images/facebook.jpg' %}" alt="Facebook" width="30px" height="30px">
+        <img src="{% static 'images/instagram.png' %}" alt="Instagram" width="30px" height="30px">
+        <img src="{% static 'images/linkedin.jpg' %}" alt="Linkedin" width="30px" height="30px">
+        <img src="{% static 'images/youtube.png' %}" alt="YouTube" width="30px" height="30px">
+      </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2025 MyShop | All Rights Reserved.</p>
+  </div>
+</footer>
+
+  <script src="{% static 'js/script.js' %}"></script>
+</body>
+</html>

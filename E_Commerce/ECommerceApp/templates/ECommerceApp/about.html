@@ -1,0 +1,172 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - MyShop</title>
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+  <style>
+    .about-container {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.about-container h1 {
+  font-size: 2.5rem;
+  color: #2e7d32;
+  margin-bottom: 20px;
+}
+
+.about-container .intro-text {
+  font-size: 1.2rem;
+  color: #555;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.mission-vision {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.mission-vision .card {
+  flex: 1;
+  min-width: 280px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.mission-vision .card h2 {
+  color: #2e7d32;
+  margin-bottom: 10px;
+}
+
+.why-us {
+  text-align: center;
+  margin: 50px auto;
+  max-width: 1100px;
+  padding: 20px;
+}
+
+.why-us h2 {
+  font-size: 2rem;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.why-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.why-card h3 {
+  color: #2e7d32;
+  margin-bottom: 8px;
+}
+
+  </style>
+</head>
+<body>
+
+  <header>
+    
+    <nav>
+      <div class="logo">🛒  MyShop</div>
+      <ul>
+       <li><a href="{% url 'home' %}">Home</a></li> 
+        <li> <a href="{% url 'about' %}">About</a> </li>
+        <li> <a href="{% url 'women' %}">Women’s World</a> </li>
+        <li> <a href="{% url 'men' %}">Men’s World</a> </li>
+        <li> <a href="{% url 'accessories' %}">Accessories</a> </li>
+        <li> <a href="{% url 'billing' %}">Billing</a> </li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="about-container">
+    <h1>About Us</h1>
+    <p class="intro-text">
+      Welcome to <strong>MyShop</strong> – your one-stop destination for trendy fashion and stylish accessories.  
+      Since our launch in 2025, we’ve been dedicated to providing quality products at affordable prices, 
+      ensuring every customer enjoys a premium shopping experience.
+    </p>
+
+    <div class="mission-vision">
+      <div class="card">
+        <h2>Our Mission</h2>
+        <p>To make fashion accessible to everyone by delivering high-quality clothing, footwear, and accessories at the best prices.</p>
+      </div>
+      <div class="card">
+        <h2>Our Vision</h2>
+        <p>To be India’s most trusted online fashion store, where style meets comfort and innovation in every product.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="why-us">
+    <h2>Why Choose Us?</h2>
+    <div class="why-grid">
+      <div class="why-card">
+        <h3>✔ Quality Products</h3>
+        <p>We ensure premium materials and modern designs in all our collections.</p>
+      </div>
+      <div class="why-card">
+        <h3>✔ Affordable Pricing</h3>
+        <p>Trendy fashion doesn’t need to break your wallet. We keep it budget-friendly.</p>
+      </div>
+      <div class="why-card">
+        <h3>✔ Fast Delivery</h3>
+        <p>Get your products delivered quickly with reliable shipping partners.</p>
+      </div>
+      <div class="why-card">
+        <h3>✔ 24/7 Support</h3>
+        <p>Our team is here to assist you anytime with your shopping experience.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section">
+        <h3>MyShop</h3>
+        <p>Fashion that speaks your style.</p>
+      </div>
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="women.html">Women</a></li>
+          <li><a href="men.html">Men</a></li>
+          <li><a href="accessories.html">Accessories</a></li>
+          <li><a href="billing.html">Billing</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Contact</h4>
+        <p>Email: support@myshop.com</p>
+        <p>Phone: +91 98765 43210</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 MyShop | All Rights Reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

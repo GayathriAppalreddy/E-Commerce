@@ -1,0 +1,249 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Men's World - E-Commerce</title>
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+  <style>
+.men-hero {
+  background: url("{% static 'images/men.jpg' %}") center/cover no-repeat;
+  color: hsl(60, 33%, 96%);
+  text-align: center;
+  padding: 200px 50px;
+  height: 450px;
+}
+
+.products {
+  padding: 40px;
+  text-align: center;
+}
+.products h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.product-card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+}
+.product-card:hover {
+  transform: scale(1.05);
+}
+.product-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.product-card h3 {
+  margin: 10px 0;
+}
+.product-card button {
+  background: #333;
+  color: #fff;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.product-card button:hover {
+  background: #555;
+}
+
+  </style>
+  
+</head>
+<body>
+  <header>
+   
+    <nav>
+       <div class="logo">🛒 MyShop</div>
+      <ul>
+        <li><a href="{% url 'home' %}">Home</a></li> 
+        <li> <a href="{% url 'about' %}">About</a> </li>
+        <li> <a href="{% url 'women' %}">Women’s World</a> </li>
+        <li> <a href="{% url 'men' %}">Men’s World</a> </li>
+        <li> <a href="{% url 'accessories' %}">Accessories</a> </li>
+        <li> <a href="{% url 'billing' %}">Billing</a> </li>
+      </ul>
+    </nav>
+  </header>
+  <section class="hero men-hero">
+    <h1>Men’s World</h1>
+    <p>Explore our 2025 fashion collection for men.</p>
+  </section>
+
+  <section class="products">
+    <h2>Our Men’s Collection</h2>
+    <div class="product-grid">
+
+      <div class="product-card">
+        <img src="{% static 'images/img1.jpg' %}" alt="Shirt">
+        <h3>Classic Shirt</h3>
+        <p>$25</p>
+        <button onclick="addToCart('Classic Shirt', 25)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="{% static 'images/img2.jpg' %}" alt="Jeans">
+        <h3>Blue Jeans</h3>
+        <p>$40</p>
+        <button onclick="addToCart('Blue Jeans', 40)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="{% static 'images/img3.jpg' %}" alt="Shoes">
+        <h3>Running Shoes</h3>
+        <p>$55</p>
+        <button onclick="addToCart('Running Shoes', 55)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="{% static 'images/img4.jpg' %}" alt="Watch">
+        <h3>Smart Watch</h3>
+        <p>$120</p>
+        <button onclick="addToCart('Smart Watch', 120)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="{% static 'images/img5.jpg' %}" alt="Jacket">
+        <h3>Leather Jacket</h3>
+        <p>$95</p>
+        <button onclick="addToCart('Leather Jacket', 95)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="{% static 'images/img6.jpg' %}" alt="Blazer">
+        <h3>Formal Blazer</h3>
+        <p>$150</p>
+        <button onclick="addToCart('Formal Blazer', 150)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="{% static 'images/img7.jpg' %}" alt="Sweater">
+        <h3>Winter Sweater</h3>
+        <p>$35</p>
+        <button onclick="addToCart('Winter Sweater', 35)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="{% static 'images/img8.jpg' %}" alt="T-Shirt">
+        <h3>Casual T-Shirt</h3>
+        <p>$20</p>
+        <button onclick="addToCart('Casual T-Shirt', 20)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="{% static 'images/men9.jpg' %}" alt="Hoodie">
+        <h3>Cool Hoodie</h3>
+        <p>$30</p>
+        <button onclick="addToCart('Cool Hoodie', 30)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="{% static 'images/men10.jpg' %}" alt="Sneakers">
+        <h3>White Sneakers</h3>
+        <p>$60</p>
+        <button onclick="addToCart('White Sneakers', 60)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="{% static 'images/men11.jpg' %}" alt="Suit">
+        <h3>Business Suit</h3>
+        <p>$200</p>
+        <button onclick="addToCart('Business Suit', 200)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="{% static 'images/men12.jpg' %}" alt="Cap">
+        <h3>Sporty Cap</h3>
+        <p>$15</p>
+        <button onclick="addToCart('Sporty Cap', 15)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="{% static 'images/men13.jpg' %}" alt="Belt">
+        <h3>Leather Belt</h3>
+        <p>$25</p>
+        <button onclick="addToCart('Leather Belt', 25)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="{% static 'images/men14.jpg' %}" alt="Wallet">
+        <h3>Classic Wallet</h3>
+        <p>$30</p>
+        <button onclick="addToCart('Classic Wallet', 30)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="{% static 'images/men15.jpg' %}" alt="Tie">
+        <h3>Silk Tie</h3>
+        <p>$18</p>
+        <button onclick="addToCart('Silk Tie', 18)">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section">
+        <h3>MyShop</h3>
+        <p>Your trusted fashion store.</p>
+      </div>
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="men.html">Men</a></li>
+          <li><a href="women.html">Women</a></li>
+          <li><a href="accessories.html">Accessories</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+      <h4>Customer Service</h4>
+      <ul>
+        <li><a href="#">Help & FAQs</a></li>
+        <li><a href="#">Shipping & Returns</a></li>
+        <li><a href="#">Order Tracking</a></li>
+        <li><a href="#">Payment Options</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+      <div class="footer-section">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <img src="{% static 'images/facebook.jpg' %}" alt="Facebook" width="30px" height="30px">
+        <img src="{% static 'images/instagram.png' %}" alt="Instagram" width="30px" height="30px">
+        <img src="{% static 'images/linkedin.jpg' %}" alt="Linkedin" width="30px" height="30px">
+        <img src="{% static 'images/youtube.png' %}" alt="YouTube" width="30px" height="30px">
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 MyShop | All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+function addToCart(productName, price) {
+  let cart = JSON.parse(localStorage.getItem("cart")) || [];
+  cart.push({ name: productName, price: price });
+  localStorage.setItem("cart", JSON.stringify(cart));
+  alert(productName + " added to cart!");
+}
+</script>
+</body>
+</html>
